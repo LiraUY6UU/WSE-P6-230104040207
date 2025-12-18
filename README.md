@@ -1,3 +1,6 @@
+#Laporan Praktikum
+[230104040207_LIRA_ANGGRAINI_P6.pdf](https://github.com/user-attachments/files/24231909/230104040207_LIRA_ANGGRAINI_P6.pdf)
+
 # RESTful API Best Practices - Products API
 
 ## Deskripsi Project
